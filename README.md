@@ -15,37 +15,6 @@
 
 <br/>
 
-<img align="right" width="35%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-## ✦ ABOUT ME
-
-<table border="0">
-<tr>
-<td width="60%" valign="middle">
-
-Hi! I'm **Virza**, an aspiring developer from Indonesia 🇮🇩.
-
-I'm interested in building digital experiences through web development, UI/UX design, and system design.
-
-- 💻 Interested in Web Development
-- 🎨 Exploring UI/UX Design
-- 🧩 Learning System Design
-- 📚 Currently learning React, Next.js, and Laravel
-- 🚀 Always excited to learn new technologies
-
-**Motto:** Build. Learn. Improve. Repeat.
-
-</td>
-<td width="40%" align="center" valign="middle">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer Animation"/>
-
-</td>
-</tr>
-</table>
-
-<br clear="right"/>
-
 ---
 
 ## ✧ WHAT I'M EXPLORING
