@@ -9,13 +9,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Virza;Aspiring+Web+Developer;Turning+Ideas+Into+Digital+Experiences;Learn+%E2%80%A2+Build+%E2%80%A2+Create" />
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/BASED_IN-INDONESIA-0F766E?style=flat-square&labelColor=0B1220" />
-<img src="https://img.shields.io/badge/FOCUS-WEB_DEVELOPMENT-2563EB?style=flat-square&labelColor=0B1220" />
-
-</div>
-
 <br/>
 
 ---
