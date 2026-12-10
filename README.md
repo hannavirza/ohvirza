@@ -19,28 +19,30 @@
 
 ## ✦ ABOUT ME
 
-```javascript
-const virza = {
-    name: "Virza",
-    role: "Aspiring Developer",
-    location: "Indonesia 🇮🇩",
+<table border="0">
+<tr>
+<td width="60%" valign="middle">
 
-    interests: [
-        "Web Development",
-        "UI/UX Design",
-        "System Design",
-        "Software Engineering"
-    ],
+Hi! I'm **Virza**, an aspiring developer from Indonesia 🇮🇩.
 
-    currentlyLearning: [
-        "React",
-        "Next.js",
-        "Laravel"
-    ],
+I'm interested in building digital experiences through web development, UI/UX design, and system design.
 
-    motto: "Build. Learn. Improve. Repeat."
-};
-```
+- 💻 Interested in Web Development
+- 🎨 Exploring UI/UX Design
+- 🧩 Learning System Design
+- 📚 Currently learning React, Next.js, and Laravel
+- 🚀 Always excited to learn new technologies
+
+**Motto:** Build. Learn. Improve. Repeat.
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer Animation"/>
+
+</td>
+</tr>
+</table>
 
 <br clear="right"/>
 
