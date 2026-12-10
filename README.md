@@ -9,9 +9,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/hannavirza">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VISITORS&color=0891B2&style=for-the-badge" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=hannavirza&label=PROFILE%20VISITORS&color=0891B2&style=for-the-badge" />
 
 </div>
 
@@ -86,77 +84,21 @@ Continuously improving my skills through experiments and projects.
 
 <div align="center">
 
-### FRONTEND DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,vite,nextjs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,cs,react,nextjs,laravel,vite,bootstrap,tailwind,wordpress,mysql,figma,git,github,vscode&theme=dark&perline=7" />
 
 <br/><br/>
 
-### BACKEND DEVELOPMENT
+<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 
-<img src="https://skillicons.dev/icons?i=php,laravel,cs&theme=dark" />
-
-<br/><br/>
-
-### DATABASE & DEVELOPMENT TOOLS
-
-<img src="https://skillicons.dev/icons?i=mysql,mssql,wordpress,figma,git,github,vscode&theme=dark" />
+<img src="https://img.shields.io/badge/Navicat-Database%20Management-1687C9?style=for-the-badge" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Navicat-Database%20Management-1687C9?style=for-the-badge&logoColor=white" />
-
-</div>
-
----
-
-## ◈ GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&hide_border=true&bg_color=0B1220&title_color=58D5F8&icon_color=00B8D9&text_color=C9D1D9&ring_color=00B8D9" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0B1220&title_color=58D5F8&text_color=C9D1D9" />
-
-<br/><br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true&background=0B1220&ring=00B8D9&fire=58D5F8&currStreakLabel=58D5F8" />
-
-</div>
-
----
-
-## ✦ FEATURED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPOSITORY&theme=transparent&hide_border=true&bg_color=0B1220&title_color=58D5F8" />
-</a>
+<img src="assets/navicat.svg" width="48" height="48" alt="Navicat" />
 
 <br/>
 
-Explore my repositories and ongoing projects.
-
-</div>
-
----
-
-## ✧ CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0B1220&color=58D5F8&line=00B8D9&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" />
-
-</div>
-
----
-
-## 🐍 CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<sub>Navicat</sub>
 
 </div>
 
@@ -166,11 +108,15 @@ Explore my repositories and ongoing projects.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/%20virza-hanna-nur-aisyah-17415a41b">
+<a href="https://github.com/hannavirza">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/virza-hanna-nur-aisyah-17415a41b">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://www.instagram.com/vrzhnn_?avpt=MTgwbjEwbW12Y3BhMA==">
+<a href="https://www.instagram.com/vrzhnn_/">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
