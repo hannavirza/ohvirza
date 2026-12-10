@@ -59,15 +59,9 @@ Continuously improving my skills through experiments and projects.
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 
-<img src="https://img.shields.io/badge/Navicat-Database%20Management-1687C9?style=for-the-badge" />
-
-<br/><br/>
-
-<img src="assets/navicat.svg" width="48" height="48" alt="Navicat" />
-
-<br/>
+<img src="https://icons.iconarchive.com/icons/papirus-team/papirus-apps/128/navicat-icon.png" width="42" height="42" alt="Navicat" align="center" />
 
 <sub>Navicat</sub>
 
@@ -83,7 +77,7 @@ Continuously improving my skills through experiments and projects.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://www.linkedin.com/in/virza-hanna-nur-aisyah-17415a41b">
+<a href="https://www.linkedin.com/in/%20virza-hanna-nur-aisyah-17415a41b">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
